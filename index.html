@@ -12,7 +12,7 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background
 .app{height:100%;display:flex;flex-direction:column;position:relative}
 header{display:flex;justify-content:space-between;align-items:center;padding:2.5vh 4vw 1.8vh;border-bottom:4px solid transparent;border-image:linear-gradient(90deg,var(--teal),var(--sky) 60%,transparent) 1}
 header img{height:9vh;max-width:40vw}
-#clock{font-size:1.9vw;font-size:clamp(12px,1.9vw,26px);color:var(--slate);text-align:right}
+#clock{font-size:1.9vw;font-size:clamp(12px,1.9vw,max(26px,1.354vw));color:var(--slate);text-align:right}
 main{flex:1;position:relative;margin:0 4vw}
 .slide{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateX(3vw);transition:opacity .8s cubic-bezier(.4,0,.2,1),transform 1s cubic-bezier(.16,1,.3,1);pointer-events:none}
 .slide.on{opacity:1;transform:none}
@@ -23,26 +23,26 @@ main{flex:1;position:relative;margin:0 4vw}
 .cl-tag{-webkit-clip-path:inset(45.89% 0% 30.17% 42.92%);clip-path:inset(45.89% 0% 30.17% 42.92%)}
 .cl-uni{-webkit-clip-path:inset(69.83% 0% 0% 0%);clip-path:inset(69.83% 0% 0% 0%)}
 h1 small{font-size:.42em;font-weight:600;color:var(--mut)}
-h1{font-size:4.6vw;font-size:clamp(24px,4.6vw,64px);color:var(--navy);margin-bottom:2.5vh;display:flex;align-items:center}
+h1{font-size:4.6vw;font-size:clamp(24px,4.6vw,max(64px,3.333vw));color:var(--navy);margin-bottom:2.5vh;display:flex;align-items:center}
 h1::after{content:"";flex:1;height:4px;background:linear-gradient(90deg,var(--teal),transparent);border-radius:4px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .card{background:var(--soft);border:1px solid var(--line);border-left:8px solid var(--teal);border-radius:20px;padding:2.5vh 2vw;display:flex;align-items:center}
 .birthday-card{position:relative}
 .birthday-card.today{background:#e6f7f8;border:2px solid var(--teal);border-left:12px solid var(--navy);box-shadow:0 0 0 3px rgba(58,155,171,.12)}
 .birthday-card.today .n{color:var(--navy)}
-.today-tag{margin-left:auto;flex:none;background:var(--navy);color:#fff;border-radius:999px;padding:.55em 1em;font-size:1.35vw;font-size:clamp(12px,1.35vw,18px);font-weight:800;letter-spacing:.04em}
-.birthday-date{flex:none;text-align:center;min-width:8vw;min-width:clamp(62px,8vw,110px);border-radius:16px;padding:1vh 1vw;background:#d9edf1;color:var(--navy)}
-.birthday-date i{display:block;font-style:normal;font-size:1.4vw;font-size:clamp(11px,1.4vw,18px);font-weight:700;text-transform:uppercase;color:var(--slate)}
-.birthday-date strong{font-size:4vw;font-size:clamp(24px,4vw,56px);line-height:1}
+.today-tag{margin-left:auto;flex:none;background:var(--navy);color:#fff;border-radius:999px;padding:.55em 1em;font-size:1.35vw;font-size:clamp(12px,1.35vw,max(18px,0.938vw));font-weight:800;letter-spacing:.04em}
+.birthday-date{flex:none;text-align:center;min-width:8vw;min-width:clamp(62px,8vw,max(110px,5.729vw));border-radius:16px;padding:1vh 1vw;background:#d9edf1;color:var(--navy)}
+.birthday-date i{display:block;font-style:normal;font-size:1.4vw;font-size:clamp(11px,1.4vw,max(18px,0.938vw));font-weight:700;text-transform:uppercase;color:var(--slate)}
+.birthday-date strong{font-size:4vw;font-size:clamp(24px,4vw,max(56px,2.917vw));line-height:1}
 .birthday-card.today .birthday-date{background:var(--navy);color:#fff}
 .birthday-card.today .birthday-date i{color:var(--sky)}
-.av{flex:none;width:7vw;width:clamp(48px,7vw,96px);height:7vw;height:clamp(48px,7vw,96px);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:2.8vw;font-size:clamp(18px,2.8vw,38px);color:#fff;background:linear-gradient(135deg,var(--teal),var(--slate))}
-.n{font-size:2.8vw;font-size:clamp(18px,2.8vw,38px);font-weight:700;color:var(--navy)}
-.s{font-size:1.8vw;font-size:clamp(13px,1.8vw,24px);color:var(--mut);margin-top:.3em}
-.date{flex:none;text-align:center;min-width:8vw;min-width:clamp(62px,8vw,110px);border-radius:16px;padding:1vh 1vw;background:var(--navy);color:#fff}
-.date i{display:block;font-style:normal;font-size:1.4vw;font-size:clamp(11px,1.4vw,18px);font-weight:700;text-transform:uppercase;color:var(--sky)}
-.date strong{font-size:4vw;font-size:clamp(24px,4vw,56px);line-height:1}
-.big{font-size:4vw;font-size:clamp(22px,4vw,58px);line-height:1.3;max-width:24em}
+.av{flex:none;width:7vw;width:clamp(48px,7vw,max(96px,5.0vw));height:7vw;height:clamp(48px,7vw,max(96px,5.0vw));border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:2.8vw;font-size:clamp(18px,2.8vw,max(38px,1.979vw));color:#fff;background:linear-gradient(135deg,var(--teal),var(--slate))}
+.n{font-size:2.8vw;font-size:clamp(18px,2.8vw,max(38px,1.979vw));font-weight:700;color:var(--navy)}
+.s{font-size:1.8vw;font-size:clamp(13px,1.8vw,max(24px,1.25vw));color:var(--mut);margin-top:.3em}
+.date{flex:none;text-align:center;min-width:8vw;min-width:clamp(62px,8vw,max(110px,5.729vw));border-radius:16px;padding:1vh 1vw;background:var(--navy);color:#fff}
+.date i{display:block;font-style:normal;font-size:1.4vw;font-size:clamp(11px,1.4vw,max(18px,0.938vw));font-weight:700;text-transform:uppercase;color:var(--sky)}
+.date strong{font-size:4vw;font-size:clamp(24px,4vw,max(56px,2.917vw));line-height:1}
+.big{font-size:4vw;font-size:clamp(22px,4vw,max(58px,3.021vw));line-height:1.3;max-width:24em}
 .big em{font-style:normal;color:var(--teal);font-weight:700}
 .foot{display:flex;align-items:center;gap:2vw;padding:1.4vh 4vw 2vh}
 .foot img{height:4.5vh}
@@ -62,6 +62,12 @@ header,.foot{transition:opacity .8s ease}
   pointer-events:none;transform-origin:top left;will-change:left,top,width,height,opacity;
 }
 .logo-flight img{display:block;width:100%;height:100%;object-fit:fill}
+.fit{width:100%;transform-origin:50% 50%}
+.card>div:not(.birthday-date):not(.date){min-width:0}
+.n{overflow-wrap:break-word;line-height:1.15}
+.s{overflow-wrap:break-word}.grid.g2{grid-template-columns:repeat(2,1fr)}
+.n.l1{font-size:2.2vw;font-size:clamp(16px,2.2vw,max(30px,1.562vw))}
+.n.l2{font-size:1.8vw;font-size:clamp(14px,1.8vw,max(24px,1.25vw))}
 
 /* Compatibilidade com navegadores antigos (TV): espaçamentos sem "gap" e fallback sem CSS Grid */
 #clock .st{display:block;font-size:.62em;opacity:.7;margin-top:.3em}
@@ -72,6 +78,7 @@ h1::after{margin-left:.4em}h1 small{margin-left:.4em}
 @supports not (display:grid){
  .grid{display:flex;flex-wrap:wrap;margin:-1vw}
  .grid>.card{margin:1vw;width:calc(33.333% - 2vw)}
+ .grid.g2>.card{width:calc(50% - 2vw)}
  .lista>.card+.card{margin-top:2vh}
 }
 </style>
@@ -333,9 +340,9 @@ function montarSlides(rows) {
     pg = (arr, n, fn) => paginar(arr, n).forEach((c, i, all) => S.push({
       html: fn(c, i, all.length)
     }));
-  if (A.length) pg(A, 4, (c, i, n) => tit1("🎂 Aniversariantes do mês", i, n) + `<div class="grid">${c.map(x => `<div class="card birthday-card ${x.hoje ? "today" : ""}"><div class="birthday-date"><i>${MESES[x.p.m - 1]}</i><strong>${String(x.p.d).padStart(2, "0")}</strong></div><div><div class="n">${esc(x.tit)}</div><div class="s">${esc(x.det)}</div></div>${x.hoje ? `<span class="today-tag">HOJE!</span>` : ""}</div>`).join("")}</div>`);
-  if (N.length) pg(N, 6, (c, i, n) => tit1("👋 Boas-vindas aos novos colegas", i, n) + `<div class="grid">${c.map(x => `<div class="card"><div class="av">${esc(ini(x.tit))}</div><div><div class="n">${esc(x.tit)}</div><div class="s">${esc(x.det)}${x.p && x.p.d ? " · Início: " + String(x.p.d).padStart(2, "0") + "/" + String(x.p.m).padStart(2, "0") : ""}</div></div></div>`).join("")}</div>`);
-  if (E.length) pg(E, 4, (c, i, n) => tit1("📅 Próximos eventos", i, n) + `<div class="lista">${c.map(x => `<div class="card">${x.q ? `<div class="date"><i>${MESES[x.q.m - 1]}</i><strong>${x.q.d}</strong></div>` : ""}<div><div class="n">${esc(x.tit)}</div><div class="s">${esc(x.det)}</div></div></div>`).join("")}</div>`);
+  if (A.length) pg(A, 4, (c, i, n) => tit1("🎂 Aniversariantes do mês", i, n) + `<div class="grid${c.length > 1 ? " g2" : ""}">${c.map(x => `<div class="card birthday-card ${x.hoje ? "today" : ""}"><div class="birthday-date"><i>${MESES[x.p.m - 1]}</i><strong>${String(x.p.d).padStart(2, "0")}</strong></div><div><div class="n${nc(x.tit)}">${esc(x.tit)}</div><div class="s">${esc(x.det)}</div></div>${x.hoje ? `<span class="today-tag">HOJE!</span>` : ""}</div>`).join("")}</div>`);
+  if (N.length) pg(N, 6, (c, i, n) => tit1("👋 Boas-vindas aos novos colegas", i, n) + `<div class="grid${c.length > 1 ? " g2" : ""}">${c.map(x => `<div class="card"><div class="av">${esc(ini(x.tit))}</div><div><div class="n${nc(x.tit)}">${esc(x.tit)}</div><div class="s">${esc(x.det)}${x.p && x.p.d ? " · Início: " + String(x.p.d).padStart(2, "0") + "/" + String(x.p.m).padStart(2, "0") : ""}</div></div></div>`).join("")}</div>`);
+  if (E.length) pg(E, 4, (c, i, n) => tit1("📅 Próximos eventos", i, n) + `<div class="lista">${c.map(x => `<div class="card">${x.q ? `<div class="date"><i>${MESES[x.q.m - 1]}</i><strong>${x.q.d}</strong></div>` : ""}<div><div class="n${nc(x.tit)}">${esc(x.tit)}</div><div class="s">${esc(x.det)}</div></div></div>`).join("")}</div>`);
   R.forEach(x => S.push({
     html: `<h1>📢 Recado</h1><p class="big">${destaque(x.tit)}</p>`
   }));
@@ -361,12 +368,23 @@ let slides = [],
   t0 = 0,
   pending = null;
 const tInicio = Date.now();
+const nc = t => t.length > 36 ? " l2" : t.length > 24 ? " l1" : "";
+function ajustar() {
+  els.forEach(s => {
+    const f = s.firstChild;
+    f.style.transform = "none";
+    const k = Math.min(1, s.clientHeight / f.offsetHeight, s.clientWidth / Math.max(f.scrollWidth, f.offsetWidth));
+    if (k < 1) f.style.transform = "scale(" + Math.max(k, .5) + ")";
+  });
+}
+window.addEventListener("resize", ajustar);
 function aplicar(rows) {
   slides = montarSlides(rows);
-  stage.innerHTML = slides.map(s => `<section class="slide">${s.html}</section>`).join("");
+  stage.innerHTML = slides.map(s => `<section class="slide"><div class="fit">${s.html}</div></section>`).join("");
   dots.innerHTML = slides.map(() => "<i></i>").join("");
   els = Array.prototype.slice.call(stage.children);
   dts = Array.prototype.slice.call(dots.children);
+  ajustar();
 }
 function entrarAnimado() {
   const o = document.getElementById("cstack").getBoundingClientRect();
@@ -548,7 +566,7 @@ function relogio() {
   }) + " · " + d.toLocaleTimeString("pt-BR", {
     hour: "2-digit",
     minute: "2-digit"
-  }) + '<span class="st">planilha lida às ' + hhmm(ultimaLeitura) + ' · conteúdo alterado às ' + hhmm(ultimaMudanca) + (falha ? ' · falha: ' + String(falha).replace(/</g, "&lt;") : '') + '</span>';
+  }) + '<span class="st">planilha lida às ' + hhmm(ultimaLeitura) + ' · conteúdo alterado às ' + hhmm(ultimaMudanca) + ' · tela ' + innerWidth + '×' + innerHeight + ' (x' + (window.devicePixelRatio || 1) + ')' + (falha ? ' · falha: ' + String(falha).replace(/</g, "&lt;") : '') + '</span>';
 }
 function carregar(primeira) {
   var origem;
