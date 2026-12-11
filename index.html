@@ -566,7 +566,7 @@ function relogio() {
   }) + " · " + d.toLocaleTimeString("pt-BR", {
     hour: "2-digit",
     minute: "2-digit"
-  }) + '<span class="st">planilha lida às ' + hhmm(ultimaLeitura) + ' · conteúdo alterado às ' + hhmm(ultimaMudanca) + ' · tela ' + innerWidth + '×' + innerHeight + ' (x' + (window.devicePixelRatio || 1) + ')' + (falha ? ' · falha: ' + String(falha).replace(/</g, "&lt;") : '') + '</span>';
+  }) + '<span class="st">planilha lida às ' + hhmm(ultimaLeitura) + ' · conteúdo alterado às ' + hhmm(ultimaMudanca) + (falha ? ' · falha: ' + String(falha).replace(/</g, "&lt;") : '') + '</span>';
 }
 function carregar(primeira) {
   var origem;
